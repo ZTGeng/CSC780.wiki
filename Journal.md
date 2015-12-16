@@ -6,6 +6,7 @@ Week 9.20 - 9.26
 3. Added park button and clear button
 4. Added textviews with hardcoded info
 5. Old Home Screen
+![](https://github.com/ZTGeng/CSC780/blob/master/images/Screenshot_2015-09-22-17-23-58.png)
 
 Week 9.27 - 10.3
 
@@ -31,6 +32,8 @@ Week 10.11 - 10.17
 5. Will start working on drawing street lines
 6. Will change info window layout as mock sweeping sign
 7. Home Screen  Confirm Dialogue
+![](https://github.com/ZTGeng/CSC780/raw/master/images/Screenshot_20151016-073957.png)
+![](https://github.com/ZTGeng/CSC780/raw/master/images/Screenshot_20151016-074100.png)
 
 Week 10.18 - 10.24
 
@@ -40,6 +43,7 @@ Week 10.18 - 10.24
 5. Will make the No Parking sign in the info window more close the real one
 6. Will make setAlarm function working
 7. Parking Sign in Info Window
+![](https://github.com/ZTGeng/CSC780/raw/master/images/Screenshot_20151025-161914.png)
 
 Week 10.25 - 10.31
 
