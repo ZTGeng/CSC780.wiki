@@ -1,4 +1,3 @@
-### Application Development Journal
 
 Week 9.20 - 9.26
 
