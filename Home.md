@@ -2,14 +2,15 @@
 
 Week 11.22 - 12.5
 
-Clear alarm button is working, which clear an alarm if there is one
-Show dialog for user's confirmation if user want to clear alarm
-Added arrows on street view to show on which side of the street the user is
-If the user clicks the car icon where user sets alarm last time, user can see the street sweeping sign and have option to cancel alarm
-SharedPreference that stores user's last parking location is working
-Will added find car function
-Will add overflow button
-Will do the final code cleaning up
+1. Clear alarm button is working, which clear an alarm if there is one
+2. Show dialog for user's confirmation if user want to clear alarm
+3. Added arrows on street view to show on which side of the street the user is
+4. If the user clicks the car icon where user sets alarm last time, user can see the street sweeping sign and 
+5. have option to cancel alarm
+6. SharedPreference that stores user's last parking location is working
+7. Will added find car function
+8. Will add overflow button
+9. Will do the final code cleaning up
 
 Week 11.15 - 11.21
 
