@@ -1,4 +1,4 @@
-## San Francisco Street Sweeping Android Application
+### Application Development Journal
 
 Week 9.20 - 9.26
 
