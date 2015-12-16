@@ -1,4 +1,4 @@
-# Android development project for CSC 780 of SFSU
+## San Francisco Street Sweeping Android Application
 
 Week 11.22 - 12.5
 
